@@ -1,0 +1,170 @@
+html{
+  scroll-behavior: smooth;
+}
+body{
+  margin: 0%;
+}
+.mysection {
+  background-color: #e1e1e1;
+  overflow: auto;
+}
+.container {
+  width: 90%;
+  margin: auto;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.item {
+  background-color: #254879;
+  border-radius: 10px;
+  text-align: center;
+  color: #f5f4f4;
+  padding: 10px;
+}
+.item h4 {
+  color: #dce8f5;
+}
+
+.b {
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #f5f4f4;
+  border: 2px solid rgb(255, 255, 255, 0.12);
+  padding: 5px;
+}
+a{
+  color: #f5f4f4;
+  text-decoration: none;
+}
+
+.item2 {
+  background-color: white;
+  border-radius: 10px;
+}
+h3 {
+  padding: 15px 15px 0 15px;
+  color: #254879;
+}
+.item2 img {
+  width: 50%;
+  border-radius: 50%;
+}
+.photo {
+  float: left;
+}
+.photo1 {
+  width: 20%;
+}
+.photo2 {
+  width: 80%;
+  span{
+    color:  #254879;
+  }
+.a{
+   border-radius: 5px;
+  background-color: #254879;
+  color: #f5f4f4;
+  padding: 5px;
+}
+
+}
+.cc {
+  overflow: auto;
+  padding: 20px;
+}
+.item3 p{
+  margin-left: 20px;
+}
+.item3 {
+  background-color: white;
+  border-radius: 10px;
+}
+h5{  color: #254879;
+font: bold;}
+.item3 .parent{
+  display: flex;
+  justify-content:space-evenly;
+  padding: 10px;
+}
+.item3 .parent .child{
+  background-color: #e1e1e1;
+  width: 20%;
+  border-radius: 10px;
+  padding-left: 20px;
+
+}
+.item4 {
+  background-color: white;
+  border-radius: 10px;
+  overflow: auto;
+   margin-top: 15px;
+}
+.item4 .child{
+  width: 90%;
+    background-color: #e1e1e1;
+    margin: auto;
+    border-radius: 20px;
+    border-left: 5px solid blue;
+    display: flex;
+    flex-wrap: wrap;
+  
+   
+}
+.item4 .child img{
+  margin: 35px;
+  width: 50%;
+  border-radius: 15px;
+}
+.item4 .child .ch{
+  width: 20%;
+
+}
+.item4 .child2{
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.item4 .child p{
+  width: 90%;
+  margin: auto;
+  margin-bottom: 25px;
+}
+.item5{
+  background-color: #254879;
+  border-radius: 10px;
+}
+.item5 h3{
+  color: #dce8f5;}
+  .item5 p{
+    color: #e1e1e1;
+  margin-left: 20px;
+}
+.c{
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #f5f4f4;
+  border: 2px solid rgb(255, 255, 255, 0.12);
+  padding: 5px;
+  margin-left: 10px;
+  margin-bottom: 10px;
+
+}
+.item6{
+  margin-top: 10px;
+  background-color: #00060e;
+  border-radius: 10px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center
+}
+.item6 p{
+  color: #dce8f5;
+  ;
+}
+hr{
+  width: 90%;
+  margin: auto;
+}
+.item6 span{
+  color: #254879;
+}
